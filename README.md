@@ -4,7 +4,7 @@
 
 A Geração Futuro ajuda jovens a conhecer seus interesses e descobrir caminhos profissionais. O teste vocacional tem 10 perguntas e mostra a afinidade com 6 áreas: Tecnologia e Inovação, Pessoas e Sociedade, Criatividade e Comunicação, Negócios e Liderança, Ciências e Descoberta, e Estética e Bem-Estar.
 
-**Site:** https://arthurps162009-netizen.github.io/geracao-futuro/
+**Site:** https://gg0185465-create.github.io/geracao-futuro/
 
 ## Páginas
 
